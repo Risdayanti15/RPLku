@@ -1,0 +1,197 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* LAYOUT */
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: white;
+  padding: 20px;
+  box-shadow: 2px 0 15px rgba(0,0,0,0.05);
+}
+
+.sidebar img {
+  width: 50px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: #f0f4ff;
+}
+
+.sidebar .active {
+  background: #2f80ed;
+  color: white;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* 🔥 HEADER CARD */
+.header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.header-left h2 {
+  margin: 0;
+}
+
+.header-left p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #888;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-right input {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: #f4f7fe;
+}
+
+/* ICON */
+.icons span {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  height: 110px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+}
+
+.card-content {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  color: white;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+/* TASK */
+.tasks {
+  flex: 2;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+/* BUTTON */
+.blue-btn {
+  background: #2f80ed;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.orange-btn {
+  background: #f2994a;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.green-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* CALENDAR */
+.calendar {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.dates span {
+  padding: 6px;
+  border-radius: 6px;
+  background: #f0f4ff;
+  text-align: center;
+  font-size: 12px;
+}
